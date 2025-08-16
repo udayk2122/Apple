@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Navigation Bar Clone</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f5f5f7;
+        }
+
+        .page-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 998;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.4s ease, visibility 0.4s ease;
+        }
+
+        .page-overlay.is-visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .global-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 44px;
+            background-color: rgba(29, 29, 31, 0.9);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            z-index: 999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .nav-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            height: 100%;
+        }
+        
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            display: inline-block;
+            padding: 0 10px;
+            line-height: 44px;
+            font-size: 12px;
+            color: #e8e8ed;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #fff;
+        }
+        
+        /* --- HOW THE FULL-WIDTH BACKGROUND WORKS --- */
+        
+        /* 1. The Outer Background Container */
+        .mega-menu {
+            position: absolute;
+            top: 44px;
+            left: 0; /* Align to the far left of the screen */
+            width: 100vw; /* **This makes the background span the entire viewport width** */
+            background-color: #1d1d1f;
+            padding: 40px 0;
+            box-sizing: border-box;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.4s ease, visibility 0.4s ease;
+        }
+        
+        /* 2. The Inner Content Container */
+        .mega-menu-content {
+            max-width: 980px; /* **This sets a max-width for the links** */
+            margin: 0 auto; /* **This centers the content within the full-width background** */
+            padding: 0 22px;
+            display: flex;
+            justify-content: flex-start;
+            gap: 80px;
+        }
+        
+        /* --- END OF KEY SECTION --- */
+        
+        .mega-menu.is-visible {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+        
+        .menu-column h6 {
+            font-size: 12px;
+            color: #86868b;
+            margin: 0 0 1em 0;
+            font-weight: 400;
+        }
+
+        .menu-column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu-column ul a {
+            display: block;
+            color: #e8e8ed;
+            text-decoration: none;
+            font-size: 24px;
+            font-weight: 600;
+            padding: 4px 0;
+            transition: color 0.3s ease;
+        }
+        
+        .menu-column ul a:hover {
+            color: #007aff;
+        }
+
+        /* Dummy content for demonstration */
+        .page-content {
+            height: 200vh;
+            background: url('https://images.unsplash.com/photo-1617802690992-158738a3c9aa?q=80&w=2940') no-repeat center center;
+            background-size: cover;
+            padding-top: 100px;
+            text-align: center;
+        }
+        .page-content h1 {
+            color: white;
+            text-shadow: 2px 2px 4px #000;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="page-overlay"></div>
+
+    <nav class="global-nav">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="#" class="nav-link"><i class="bi bi-apple"></i></a></li>
+            <li class="nav-item has-megamenu">
+                <a href="#" class="nav-link">Store</a>
+                <div class="mega-menu">
+                    <div class="mega-menu-content">
+                        <div class="menu-column">
+                            <h6>Shop</h6>
+                            <ul>
+                                <li><a href="#">Shop the Latest</a></li>
+                                <li><a href="#">Mac</a></li>
+                                <li><a href="#">iPad</a></li>
+                            </ul>
+                        </div>
+                        <div class="menu-column">
+                            <h6>Quick Links</h6>
+                            <ul>
+                                <li><a href="#">Find a Store</a></li>
+                                <li><a href="#">Order Status</a></li>
+                            </ul>
+                        </div>
+                        <div class="menu-column">
+                            <h6>Shop Special Stores</h6>
+                            <ul>
+                                <li><a href="#">Education</a></li>
+                                <li><a href="#">Business</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link">Mac</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">iPad</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">iPhone</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">Watch</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">Support</a></li>
+            <li class="nav-item"><a href="#" class="nav-link"><i class="bi bi-search"></i></a></li>
+            <li class="nav-item"><a href="#" class="nav-link"><i class="bi bi-bag"></i></a></li>
+        </ul>
+    </nav>
+
+    <div class="page-content">
+        <h1>Hover "Store" to see the full-width background</h1>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuItems = document.querySelectorAll('.nav-item.has-megamenu');
+            const pageOverlay = document.querySelector('.page-overlay');
+
+            menuItems.forEach(item => {
+                const megaMenu = item.querySelector('.mega-menu');
+                
+                item.addEventListener('mouseenter', function() {
+                    if (megaMenu) {
+                        megaMenu.classList.add('is-visible');
+                        pageOverlay.classList.add('is-visible');
+                    }
+                });
+
+                item.addEventListener('mouseleave', function() {
+                    if (megaMenu) {
+                        megaMenu.classList.remove('is-visible');
+                        pageOverlay.classList.remove('is-visible');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

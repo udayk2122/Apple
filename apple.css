@@ -1,0 +1,1046 @@
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.main_header {
+  display: flex;
+  height: 50px;
+  width: auto;
+  flex-wrap: wrap;
+  background-color: #f4f4f7;
+  align-items: center;
+  justify-content: space-between;
+}
+a {
+  text-decoration: none;
+  color: black;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 100;
+  letter-spacing: -.022em;
+  line-height: 1.4705882353;
+  font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+#opt1 {
+  margin-left: 250px;
+}
+#opt13 {
+  margin-right: 250px;
+}
+#para1 {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+#offer1 {
+  color: rgb(55, 76, 241);
+  font-size: 13px;
+  font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+#offer {
+  height: 60px;
+  width: auto;
+  background-color: white;
+}
+#first_sec {
+  height: 200px;
+  width: auto;
+  display: flex;
+  justify-content: space-around;
+  background-color: #f4f4f7;
+}
+#store {
+  display: inline;
+  font-size: 50px;
+}
+#First_div {
+  width: 800px;
+  height: 200px;
+  text-align: left;
+  justify-content: center;
+  padding: 25px;
+  margin-top: 20px;
+  display: inline;
+  font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 550;
+  letter-spacing: -.003em;
+  line-height: 1.0834933333;
+}
+#para_div1 {
+  display: inline;
+}
+.div_para {
+  font-size: 50px;
+  color: rgb(110, 110, 115);
+}
+#second_div {
+  display: flex;
+  column-gap: 20px;
+  width: 400px;
+  height: 200px;
+  justify-content: center;
+  padding: 50px;
+}
+#sec2_div {
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+}
+#third_div {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+#img1 {
+  border-radius: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.linker {
+  color: rgb(43, 89, 206);
+}
+.linker:hover {
+  text-decoration: underline;
+}
+.third_para {
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+}
+.Hyper_img {
+  width: 120px;
+  height: 78px;
+  column-gap: 40px;
+  background-size: contain;
+}
+#second_section_1div {
+  display: flex;
+  justify-content: space-around;
+}
+#product_sec {
+  height: 200px;
+  width: auto;
+  background-color: #f4f4f7;
+  align-content: center;
+}
+#second_section_2div {
+  height: 30px;
+  width: auto;
+  display: flex;
+  justify-content: space-around;
+}
+.products_list {
+  text-align: center;
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 550;
+  text-decoration: solid;
+  letter-spacing: -0.224px;
+  line-height: 40.003px;
+}
+.products_list:hover {
+  text-decoration: underline;
+}
+#img2 {
+  margin-left: 100px;
+}
+.last {
+  color: rgb(110, 110, 115);
+  display: inline;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.196px;
+  line-height: 32px;
+  background-color: #f4f4f7;
+}
+#section3 {
+  height: 80px;
+  width: auto;
+  background-color: #f4f4f7;
+  padding: 30px;
+}
+#latest {
+  color: black;
+  margin-left: 70px;
+}
+#section4 {
+  display: flex;
+  justify-content: space-around;
+  column-gap: 30px;
+  background-color: #f4f4f7;
+}
+.divider {
+  height: 500px;
+  width: 420px;
+  border-radius: 20px;
+  background-size: cover;
+  color: white;
+}
+#divider1 {
+  background-image: url(./store-card-40-iphone-16-pro-202409.jpeg);
+  background-size: cover;
+  color: white;
+  padding: 10px;
+  margin-left: 90px;
+}
+#divider2 {
+  background-image: url(./store-card-40-bts-offer-featured-202505_GEO_IN.jpeg);
+}
+#divider3 {
+  background-image: url(./store-card-40-macbook-air-202503.jpeg);
+}
+#divider4 {
+  background-image: url(./store-card-40-ipad-air-202503.jpeg);
+}
+.divider:hover {
+  transform: scale(1.02, 1.02);
+}
+.apple16 {
+  padding: 5px;
+  margin-left: 20px;
+}
+#iphone16 {
+  margin-top: 35px;
+  color: rgb(255, 255, 255);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 550;
+  height: 32px;
+  letter-spacing: 0.196px;
+  line-height: 32px;
+}
+#intell {
+  background-clip: text;
+  background-image: linear-gradient(108deg, rgb(0, 121, 208) 10px, rgb(158, 82, 216) 32%, rgb(218, 54, 92) 84%, rgb(208, 73, 1) 100%);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  -webkit-text-fill-color: transparent;
+  font-style: normal;
+  font-weight: 600;
+  height: 30px;
+  line-height: 20px;
+}
+#price {
+  font-size: 15px;
+  font-weight: 200;
+  line-height: 20px;
+}
+#limit_off {
+  color: rgb(182, 68, 0);
+  font-size: 14px;
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: -0.12px;
+  line-height: 16.0005px;
+  font-weight: 520;
+  padding: 20px;
+  margin-left: 10px;
+}
+#saver_mac {
+  color: black;
+  font-size: 28px;
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: -0.12px;
+  line-height: 30.0005px;
+  font-weight: 600;
+  margin-left: 30px;
+}
+#super {
+  font-size: 15px;
+  font-weight: bolder;
+}
+.mac_book {
+  margin-left: 30px;
+}
+#mac_book {
+  color: black;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 550;
+  height: 32px;
+  letter-spacing: 0.196px;
+  line-height: 50px;
+  padding: 30px;
+}
+#artificial {
+  background-clip: text;
+  background-image: linear-gradient(108deg, rgb(0, 121, 208) 10px, rgb(158, 82, 216) 32%, rgb(218, 54, 92) 84%, rgb(208, 73, 1) 100%);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  -webkit-text-fill-color: transparent;
+  font-style: normal;
+  font-weight: 600;
+  height: 30px;
+  line-height: 30px;
+  margin-left: 60px;
+}
+#price1 {
+  font-size: 15px;
+  font-weight: 200;
+  line-height: 30px;
+  margin-left: 60px;
+  color: black;
+}
+.section5 {
+  height: 100px;
+  width: auto;
+  background-color: #f4f4f7;
+  padding: 50px;
+  margin-left: 0px;
+}
+#section6 {
+  display: flex;
+  justify-content: space-around;
+  height: 500px;
+  width: auto;
+  column-gap: 20px;
+  background-color: #f4f4f7;
+}
+.sec6 {
+  width: 420px;
+  height: 500px;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+}
+#sec6_div1 {
+  margin-left: 90px;
+  background-image: url(./store-card-50-shop-.jpeg);
+}
+#sec6_div2 {
+  background-image: url(./store-card-50-specialist-help-202506.jpeg);
+}
+#sec6_div3 {
+  background-image: url(./store-card-50-taa-202505.jpeg);
+}
+.sec6:hover {
+  transform: scale(1.02, 1.02);
+}
+.spec {
+  color: rgb(29, 29, 31);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.196pxl;
+  margin-left: 20px;
+}
+#special {
+  padding-top: 40px;
+}
+.spec_para {
+  margin-left: 20px;
+  color: rgb(29, 29, 31);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+}
+#man_vi {
+  margin-left: 20px;
+  padding-top: 30px;
+  color: rgb(66, 66, 69);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+}
+#man_specail {
+  margin-left: 20px;
+  color: rgb(0, 0, 0);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 25px;
+}
+#Explo_apple {
+  margin-left: 20px;
+  padding-top: 30px;
+  color: rgb(66, 66, 69);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 10px;
+  letter-spacing: -0.12px;
+}
+#apple_intell {
+  margin-left: 20px;
+  padding-top: 20px;
+  color: rgb(0, 0, 0);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: -0.12px;
+  text-transform: capitalize;
+}
+#come_try {
+  margin-left: 20px;
+  padding-top: 20px;
+  color: rgb(0, 0, 0);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.12px;
+}
+#section7 {
+  height: 250px;
+  width: auto;
+  background-color: #f4f4f7;
+  display: flex;
+  justify-content: space-around;
+  column-gap: 20px;
+}
+.sec7_div {
+  width: 313px;
+  height: 240px;
+  border-radius: 20px;
+  background-color: white;
+}
+#sec7_div1 {
+  margin-left: 95px;
+}
+.sec7_div:hover {
+  transform: scale(1.02, 1.02);
+}
+#card_icon {
+  margin-top: 30px;
+  margin-left: 30px;
+  font-size: 40px;
+  color: green;
+  font-weight: 200;
+}
+.emi {
+  color: rgb(0, 0, 0);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 25px;
+  margin-left: 30px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 30px;
+  letter-spacing: -0.12px;
+  text-transform: capitalize;
+}
+#home_ex {
+  font-size: 40px;
+  color: rgb(43, 96, 220);
+  margin-top: 30px;
+  margin-left: 30px;
+}
+.exchange {
+  color: rgb(43, 96, 220);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 25px;
+  margin-left: 30px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 30px;
+  letter-spacing: -0.12px;
+}
+.Sec7_para {
+  display: inline;
+  color: black;
+}
+#exchange2 {
+  margin-left: 30px;
+  color: rgb(0, 0, 0);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 25px;
+  font-style: normal;
+  font-weight: bold;
+  line-height: 30px;
+  letter-spacing: -0.12px;
+}
+#exchange3 {
+  margin-left: 30px;
+  color: rgb(0, 0, 0);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 30px;
+  letter-spacing: -0.12px;
+}
+#apple_sec7_header1 {
+  margin-left: 30px;
+  background-clip: text;
+  background-image: linear-gradient(to right, rgb(248, 171, 94) 0px, rgb(243, 105, 97) 20%, rgb(161, 118, 200) 40%, rgb(117, 155, 235) 60%, rgb(101, 190, 179) 80%, rgb(112, 219, 150) 100%);
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 50px;
+  letter-spacing: 0.216px;
+  -webkit-text-fill-color: rgba(0, 0, 0, 0);
+}
+#apple_sec7 {
+  margin-top: 30px;
+  margin-left: 30px;
+  font-size: 40px;
+  background-clip: text;
+  background-image: linear-gradient(to right, rgb(248, 171, 94) 0px, rgb(243, 105, 97) 20%);
+  color: rgb(29, 29, 31);
+  -webkit-text-fill-color: rgba(0, 0, 0, 0);
+}
+#smile_icon {
+  margin-top: 30px;
+  margin-left: 30px;
+  font-size: 40px;
+  color: #ac39ff;
+  font-weight: 100;
+}
+#smile {
+  margin-left: 30px;
+  color: rgb(0, 0, 0);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 550;
+  line-height: 30px;
+  letter-spacing: -0.12px;
+}
+#smile1 {
+  margin-left: 30px;
+  color: #ac39ff;
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 550;
+  line-height: 30px;
+  letter-spacing: -0.12px;
+}
+#section8 {
+  width: auto;
+  height: 510px;
+  background-color: #f4f4f7;
+  display: flex;
+  justify-content: space-around;
+  column-gap: 20px;
+}
+.sec8_div {
+  background-color: white;
+  width: 400px;
+  height: 500px;
+}
+#sec8_div2 {
+  width: 313px;
+  height: 500px;
+  background-color: white;
+  border-radius: 20px;
+}
+#sec8_div1:hover {
+  transform: scale(1.02, 1.02);
+}
+#sec9_div1:hover {
+  transform: scale(1.02, 1.02);
+}
+#sec8_div2:hover {
+  transform: scale(1.02, 1.02);
+}
+#sec8_div1 {
+  background-image: url(./accessory_phone.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+  margin-left: 100px;
+}
+#sec9_div1 {
+  background-image: url(./apple-music-202412.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+  margin-left: 100px;
+}
+#sec8_para1 {
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  height: 32px;
+  letter-spacing: 0.196px;
+  line-height: 32px;
+  padding: 24px;
+}
+#sec8_para2 {
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 0.196px;
+  line-height: 20px;
+  padding-top: 10px;
+  margin-left: 23px;
+}
+#sec8_divider {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 300px;
+  height: 450px;
+}
+#sec8_imgm {
+  margin-top: 50px;
+  margin-left: 40px;
+  margin-right: 20px;
+}
+#sec8_header {
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 550;
+  letter-spacing: 0.196px;
+  line-height: 20px;
+  align-self: flex-start;
+  margin-top: 100px;
+  margin-left: 20px;
+}
+#sec8_para3 {
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.196px;
+  line-height: 20px;
+  align-self: flex-start;
+  margin-left: 20px;
+  margin-top: 50px;
+}
+#section9 {
+  width: auto;
+  height: 510px;
+  background-color: #f4f4f7;
+  display: flex;
+  justify-content: space-around;
+  column-gap: 20px;
+}
+#sec9_para1 {
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  height: 32px;
+  letter-spacing: 0.196px;
+  line-height: 32px;
+  padding: 25px;
+  margin-left: 2px;
+}
+#sec9_para3_div1 {
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  height: 32px;
+  letter-spacing: 0.196px;
+  margin-left: 30px;
+}
+#sec9_para3_div2 {
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  height: 32px;
+  letter-spacing: 0.196px;
+  margin-left: 30px;
+  margin-top: 100px;
+}
+#sec9_para3 {
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  height: 32px;
+  letter-spacing: 0.196px;
+  margin-left: 30px;
+  margin-top: 80px;
+}
+.sec9_div1_matter {
+  align-self: flex-start;
+  margin-left: 30px;
+  line-height: 20px;
+}
+#sec9_head1 {
+  color: rgb(182, 68, 0);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  height: 16px;
+  letter-spacing: -0.12px;
+  margin-top: 20px;
+}
+#sec9_header {
+  margin-top: 10px;
+  line-height: 20px;
+}
+#section10 {
+  height: 510px;
+  width: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  background-color: #f4f4f7;
+}
+.sec10_div {
+  width: 450px;
+  height: 500px;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: white;
+}
+.sec10_div:hover {
+  transform: scale(1.02, 1.02);
+}
+#sec10_dev1 {
+  margin-left: 100px;
+  background-image: url(./apple-intelligence-202503_GEO_IN.jpeg);
+}
+#sec10_dev2 {
+  background-image: url(./mothers-day-gifting-202504.jpeg);
+}
+#sec10_dev3 {
+  background-image: url(./store-card-50-subscriptions-202108_GEO_UK.jpeg);
+}
+#sec10_head {
+  padding-top: 30px;
+  background-clip: text;
+  background-image: linear-gradient(108deg, rgb(0, 121, 208) 0px, rgb(158, 82, 216) 32%, rgb(218, 54, 92) 84%, rgb(208, 73, 1) 100%);
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.196px;
+  margin-left: 30px;
+  -webkit-text-fill-color: rgba(0, 0, 0, 0);
+}
+#sec10_para {
+  color: rgb(29, 29, 31);
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  height: 32px;
+  margin-left: 30px;
+  letter-spacing: 0.196px;
+}
+#sec10_div2_head {
+  padding-top: 30px;
+  margin-left: 30px;
+  color: rgb(29, 29, 31);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+}
+#sec10_div2_head2 {
+  margin-left: 30px;
+  color: rgb(29, 29, 31);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  font-style: normal;
+}
+#sec10_div2_head3 {
+  margin-left: 30px;
+  color: rgb(29, 29, 31);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+}
+.sec10_div3_head {
+  margin-left: 30px;
+  color: rgb(29, 29, 31);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 30px;
+}
+#sec10_div3_head1 {
+  padding-top: 30px;
+}
+#section11 {
+  width: auto;
+  height: 510px;
+  background-color: #f4f4f7;
+  display: flex;
+  justify-content: flex-start;
+  column-gap: 30px;
+}
+.sec11_div {
+  width: 400px;
+  height: 500px;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#sec11_div1 {
+  margin-left: 100px;
+  background-image: url(./edu-macbook-air-ipad-air-202503.jpeg);
+}
+#sec11_div2 {
+  background-image: url(./education-202505_GEO_IN.jpeg);
+}
+#sec11_div1:hover {
+  transform: scale(1.02, 1.02);
+  ;
+}
+#sec11_div2:hover {
+  transform: scale(1.02, 1.02);
+  ;
+}
+#sec11_div1_head2 {
+  margin-top: 15px;
+  margin-left: 30px;
+  color: rgb(29, 29, 31);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 20px;
+  font-style: normal;
+}
+#super_id {
+  font-size: 14px;
+}
+#sec11_div2_head {
+  padding-top: 30px;
+  margin-left: 30px;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+}
+#sec11_div2_head2 {
+  margin-top: 10px;
+  margin-left: 30px;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 32px;
+  font-style: normal;
+}
+#sec11_div2_head3 {
+  margin-left: 30px;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+}
+#Quick {
+  width: auto;
+  height: 100px;
+  background-color: #f4f4f7;
+}
+#div_quick {
+  padding-top: 40px;
+  margin-left: 100px;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  font-style: normal;
+}
+#section12 {
+  width: auto;
+  height: 90px;
+  background-color: #f4f4f7;
+}
+#sec12_main_div {
+  display: flex;
+  justify-content: flex-start;
+  column-gap: 20px;
+  width: 580px;
+  height: 80px;
+  background-color: #f4f4f7;
+  margin-left: 100px;
+}
+.sce12_sub_divs {
+  text-align: center;
+  padding: 9px;
+  width: 130px;
+  height: 40px;
+  border: 1px solid black;
+  border-radius: 50px;
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+}
+.sce12_sub_divs:hover {
+  background-color: black;
+  color: white;
+  text-decoration: underline;
+}
+#section13 {
+  width: auto;
+  height: 750px;
+  background-color: #f4f4f7;
+}
+#sec13_sub_div {
+  margin-left: 240px;
+  margin-right: 350px;
+}
+.sec13_paras {
+  color: rgba(0, 0, 0, 0.56);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  height: 48px;
+  letter-spacing: -0.12px;
+  line-height: 16.0005px;
+}
+#sec8_acn {
+  color: black;
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  height: 48px;
+  letter-spacing: -0.12px;
+  line-height: 16.0005px;
+  text-decoration: underline;
+}
+#section14 {
+  width: auto;
+  height: 490px;
+  background-color: #f4f4f7;
+}
+#sec14_div {
+  width: 300px;
+  height: 30px;
+  margin-left: 240px;
+  display: flex;
+  justify-content: flex-start;
+  column-gap: 5px;
+}
+#apple_fot {
+  font-size: 20px;
+}
+#sec14_span {
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.56);
+}
+#sec14_para {
+  color: rgba(0, 0, 0, 0.88);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  padding: 3px;
+}
+#apple_fot:hover {
+  color: rgb(0, 0, 0);
+}
+#sec14_sec2 {
+  width: 920px;
+  height: 340px;
+  display: flex;
+  justify-content: flex-start;
+  column-gap: 30px;
+}
+.sec14_sect2_div {
+  width: 200px;
+  height: 400px;
+}
+.list_items {
+  line-height: 25px;
+  color: rgba(0, 0, 0, 0.88);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+}
+.list_items:hover {
+  text-decoration: underline;
+}
+#list_2_off {
+  line-height: 30px;
+}
+#list_03 {
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 550px;
+}
+#footer_span {
+  color: rgba(0, 0, 0, 0.56);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  height: 48px;
+  letter-spacing: -0.12px;
+  line-height: 16.0005px;
+}
+.footer_an {
+  color: rgb(0, 102, 204);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  height: 48px;
+  letter-spacing: -0.12px;
+  line-height: 16.0005px;
+  text-decoration: underline;
+}
+#sec14_sec3 {
+  height: 462px;
+  margin-left: 240px;
+  margin-right: 350px;
+}
+#footer_copy {
+  display: flex;
+  height: 50px;
+  background-color: #f4f4f7;
+  justify-content: flex-start;
+  column-gap: 20px;
+  padding-top: 20px;
+}
+#country {
+  margin-left: 260px;
+  color: rgba(0, 0, 0, 0.72);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.12px;
+  line-height: 16.0005px;
+}
+.para_footer {
+  color: rgba(0, 0, 0, 0.56);
+  font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.12px;
+  line-height: 16.0005px;
+}
+.footer_para_an {
+  color: rgba(0, 0, 0, 0.72);
+}
+.footer_para_an:hover {
+  text-decoration: underline;
+}
